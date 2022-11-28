@@ -1,4 +1,4 @@
-## Welcome to the .github wiki!
+## Welcome to the [witteker](/witteker) wiki!
 
 ## Table of Contents
 
